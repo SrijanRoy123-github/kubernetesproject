@@ -1,0 +1,13 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.pytest_cache
+*.sqlite
+*.db
+.venv
+venv
+.git
+.gitignore
+.idea
+.DS_Store
